@@ -15,40 +15,37 @@ We all are volunteers on the Steering Committee and we are really excited to wor
 
 ## Introducing the new Steering Committee
 
-<img src="/assets/media/aida.png" class="center" width="50%" >
 
-**Aida Andrades Valtueña (she/her)  - Chair**
 
-I am a postdoc at the Max Planck Institute for Evolutionary Anthropology working in the Computational Pathogenomics group. My main interest lies in pathogen emergence, dispersal and ecology and exploring new computational methods to make the most out of our little data! I am a passionate gardener, dog lover and a knitter.  
-
-Contact: aida_andrades@eva.mpg.de, [**X**](http://x.com/aidaanva)
 
 
 <img src="/assets/media/Marcel_Keller_spaam.png" class="center" width="25%" >
 
-**Marcel Keller (he/him)  - Secretary**
+**Marcel Keller (he/him)  - Chair**
 
 I am a research fellow based at the University of Basel and affiliated with the University of Tartu. I work primarily on pathogens and humans and I am particularly interested in the integration of different methodologies and disciplines to explore the past.
 Contact: marcel.keller@unibas.ch
 
-
-<img src="/assets/media/Maria_Lopopolo_spaam.png" class="center" width="25%" >
-
-**Maria Lopopolo (she/her)  - Secretary**
-
-I am a postdoctoral researcher at the Institut Pasteur, Paris, France. I am interested in applying interdisciplinary approaches to the study of past populations from a genetic, anthropological, and metagenomic point of view. My passions include ballet training, reading novels, roller skating, and Italian food.
-
-Contact: maria.lopopolo@pasteur.fr, [X](http://x.com/Maria_Lopopolo)
-
-
 <img src="/assets/media/Davide_Bozzi_spaam.png" class="center" width="25%" >
 
-**Davide Bozzi (he/him) - Engagement Team**
+**Davide Bozzi (he/him) - Secretary**
 
 Hello! My name is Davide! I am a PhD student in the field of Ancient Metagenomics with a focus on the study of the evolution of human pathogens. Originally from Italy, I am currently based at the University of Lausanne in Switzerland in the computational biology department. 
 
 Contact: davide.bozzi@unil.ch
 
+<img src="/assets/media/Erin.jpeg" class="center" width="25%" >
+
+**Erin Barnett - Secretary**
+
+I am a senior PhD student in the Blanco-Melo lab at the Fred Hutchinson Cancer Center and
+University of Washington in the United States. I received a bachelor’s degree in Global Health where I
+became particularly passionate about the history of RNA viruses and their impact on the human
+population. This translated to my PhD research where I focus on aRNA metagenomics for aRNA viral
+discovery, and I am interested in furthering our understanding of aRNA as a whole. My hobbies
+include football (not the American kind) and baking anything from sourdough to cookies!
+
+Contact: ebarnet2@fredhutch.org
 
 <img src="/assets/media/Sierra_Blunt_spaam.png" class="center" width="25%" >
 
@@ -75,15 +72,30 @@ I am a PhD student at the Ancient Genomics Laboratory at the Francis Crick Insti
 
 Contact: anastasia.brativnyk@crick.ac.uk
 
+<img src="/assets/media/Zoe.png" class="center" width="25%" >
+
+**Zoé Pochon (she/her) - Engagement Team**
+
+I am interested in integrating archaeogenomics with archaeological and historical context to bring new clues to our understanding of the lives of past people. I work with all types of ancient pathogens and co-developed aMeta. My PhD focused on fine-tuning methods for low-coverage detection and authentication to create an overview of the pathogen landscape of archaeological sites. In my postdoc, I will complement this experience by exploring higher-coverage genomes and evolutionary analyses in ancient pathogen genomics. Outside of research, I like hanging out with friends, playing strategic board games and video games, travelling and tasting good food.
+
+Contact: zoe.pochon@arklab.su.se
 
 <img src="/assets/media/Mariana_Escobar_spaam.JPG" class="center" width="25%" >
 
-**Mariana Escobar-Rodríguez (she/her) - Social Media Team**
+**Mariana Escobar-Rodríguez (she/her) - Ethics and Diversity Team**
 
 I’m a PhD student at the Microbial Paleogenomics unit of the Pasteur Institute, Paris. I am interested in investigating the impact of European colonization of the Southern Cone of the Americas from both a microbial and human genetics perspective.
 I enjoy cinema and Mexican pastries.
 
 Contact: mescobar@pasteur.fr
+
+<img src="/assets/media/Gabriel.jpeg" class="center" width="25%" >
+
+**Gabriel Frassetto Raimundo - Ethics and Diversity Team**
+
+I'm a PhD student at the Laboratory for Human Evolutionary Studies, University of São Paulo, Brazil. My research focuses on bioethical implications of ancient human DNA research, analysing regulatory frameworks through the perspectives of different stakeholders, with a particular focus on the Latin American context. My current work aims to develop ethical guidelines for aDNA research in Brazil, and to contribute to philosophical discussions of the ethical dilemmas surrounding human remains research, drawing especially on Hans Jonas' philosophy. Beyond academia, I'm a huge Beyoncé fan who enjoys going to the gym, gardening, and snacking (almost as much as my cats).
+
+Contact: gabriel.raimundo@usp.br
 
 <img src="/assets/media/Joanna_H_Bonczarowska_spaam.jpg" class="center" width="25%" >
 
@@ -111,6 +123,13 @@ Contact: lcarrilloolivas@liigh.unam.mx, [X](http://x.com/LauCO32363528 )
 
 
 ## Previous Steering Committee Members
+
+<img src="/assets/media/aida.png" class="center" width="50%" >
+Aida Andrades Valtueña (she/her)  - Chair
+
+I am a postdoc at the Max Planck Institute for Evolutionary Anthropology working in the Computational Pathogenomics group. My main interest lies in pathogen emergence, dispersal and ecology and exploring new computational methods to make the most out of our little data! I am a passionate gardener, dog lover and a knitter.  
+
+Contact: aida_andrades@eva.mpg.de, [**X**](http://x.com/aidaanva)
 
 <img src="/assets/media/Miriam.png" class="center" width="50%" >
 
@@ -144,13 +163,14 @@ I am a postdoc at the Institut Pasteur in Paris, France, and a faculty member of
 
 Contact: enelson@pasteur.fr, [**twitter**](http://twitter.com/eanelson42)
 
-<img src="/assets/media/maria.png" class="center" width="50%" >
 
-Maria Lopopolo (she/her) - Social Media Team
+<img src="/assets/media/Maria_Lopopolo_spaam.png" class="center" width="25%" >
 
-I am a PhD student at the Institut Pasteur, Paris, France. I am interested in applying interdisciplinary approaches to the study of past populations from a genetic, anthropological, and metagenomic   point of view. My passions include ballet training, reading novels, roller skating, and Italian food. 
+Maria Lopopolo (she/her)  - Secretary
 
-Contact:  [**twitter**](http://twitter.com/Maria_Lopopolo), maria.lopopolo@pasteur.fr (email).
+I am a postdoctoral researcher at the Institut Pasteur, Paris, France. I am interested in applying interdisciplinary approaches to the study of past populations from a genetic, anthropological, and metagenomic point of view. My passions include ballet training, reading novels, roller skating, and Italian food.
+
+Contact: maria.lopopolo@pasteur.fr, [X](http://x.com/Maria_Lopopolo)
 
 <img src="/assets/media/Kadir.png" class="center" width="50%" >
 
