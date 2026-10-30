@@ -128,4 +128,8 @@ The social media team is responsible for the outreach of the community, by tweet
 
 The engagement officers are responsible for coming up with new initiatives (projects, summer schools, outreach activities, etc.) and propose them to the community. They will also oversee ongoing initiatives and provide support for them to reach their goals. They will ensure that the initiative is known in the community, as well as outside the community together with the media team. As well as suggesting potential funding sources for the initiative, by engaging with the treasurer team.
 
-23rd of January 2026
+## Ethics and Diversity team
+
+The SPAAM Ethics and Diversity Team aims to foster an inclusive and respectful environment where everyone feels welcome, valued, and represented. We welcome suggestions and ideas on how to actively promote diverse voices and perspectives within our field. We hope to broaden SPAAM's reach and contribute to a more diverse, equitable, and welcoming scientific community.
+
+30th of October 2026
