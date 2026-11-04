@@ -78,7 +78,7 @@ Contact: anastasia.brativnyk@crick.ac.uk
 
 I am interested in integrating archaeogenomics with archaeological and historical context to bring new clues to our understanding of the lives of past people. I work with all types of ancient pathogens and co-developed aMeta. My PhD focused on fine-tuning methods for low-coverage detection and authentication to create an overview of the pathogen landscape of archaeological sites. In my postdoc, I will complement this experience by exploring higher-coverage genomes and evolutionary analyses in ancient pathogen genomics. Outside of research, I like hanging out with friends, playing strategic board games and video games, travelling and tasting good food.
 
-Contact: zoe.pochon@arklab.su.se
+Contact: zoe.pochon@sund.ku.dk
 
 <img src="/assets/media/Mariana_Escobar_spaam.JPG" class="center" width="25%" >
 
