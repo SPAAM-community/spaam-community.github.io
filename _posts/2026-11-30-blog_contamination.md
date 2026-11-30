@@ -62,15 +62,7 @@ Even with these careful steps, modern contamination is inevitable. It is not unc
 
 ## Annotated References
 
-1.	Scott R. Woodward et al., DNA Sequence from Cretaceous Period Bone Fragments. Science 266, 1229-1232(1994). DOI:10.1126/science.7973705.
-
-   _Initial paper of “dinosaur DNA”._
-2.	S. Blair Hedges, Mary H. Schweitzer,Detecting Dinosaur DNA. Science 268, 1191-1192(1995). DOI:10.1126/science.7761839.
-
-  _Study showing that the “dinosaur” DNA is contaminated human DNA._ 
-3.	Elizabeth Clare et al., Measuring biodiversity from DNA in the air. Current Biology 32, 693-700.e5 (2022). DOI: 10.1016/j.cub.2021.11.064.
-
-   _Study on airborne DNA._
-4.	Harinder Singh et al., Biological signatures of history: Examination of composite biomes and Y chromosome analysis from da Vinci-associated cultural artifacts. bioRxiv 2026.01.06.697880 (2026). DOI:10.64898/2026.01.06.69788.
-
-   _Study on the DNA of Leonardo da Vinci._
+1.	Scott R. Woodward et al., DNA Sequence from Cretaceous Period Bone Fragments. Science 266, 1229-1232(1994). DOI:10.1126/science.7973705. _Initial paper of “dinosaur DNA”._
+2.	S. Blair Hedges, Mary H. Schweitzer,Detecting Dinosaur DNA. Science 268, 1191-1192(1995). DOI:10.1126/science.7761839. _Study showing that the “dinosaur” DNA is contaminated human DNA._ 
+3.	Elizabeth Clare et al., Measuring biodiversity from DNA in the air. Current Biology 32, 693-700.e5 (2022). DOI: 10.1016/j.cub.2021.11.064. _Study on airborne DNA._
+4.	Harinder Singh et al., Biological signatures of history: Examination of composite biomes and Y chromosome analysis from da Vinci-associated cultural artifacts. bioRxiv 2026.01.06.697880 (2026). DOI:10.64898/2026.01.06.69788. _Study on the DNA of Leonardo da Vinci._
