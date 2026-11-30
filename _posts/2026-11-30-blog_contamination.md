@@ -1,7 +1,7 @@
 ---
 layout: post
 title: "Preventing Contamination in Ancient DNA"
-date: 2026-30-11
+date: 2026-11-30
 categories: temp
 authors:
   - Ariane E. Thomas
