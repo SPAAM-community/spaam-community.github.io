@@ -2,10 +2,10 @@
 layout: post
 title: "Preventing Contamination in Ancient DNA"
 date: 2026-11-30
-categories: temp
+categories: Blog
 authors:
   - Ariane E. Thomas
-tags: 
+tags: spaam, blog
 ---
 
 _by [Ariane E. Thomas](https://bsky.app/profile/arianeethomas.bsky.social)_
